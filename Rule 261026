@@ -202,6 +202,7 @@ mail.naver.com##.quick_link
 mail.naver.com##.section_typemail
 mail.naver.com##.smart_channel
 mail.naver.com##li.support.mailbox_item:nth-of-type(11)
+mail.naver.com###root > div:nth-child(2) > nav.lnb:last-child > div.lnb_inner > div.lnb_header:first-child > div.lnb_filtered_mailbox:last-child
 mybox.naver.com###content > div.task_area_wrap:first-child > div.task_area > div.cmn_promotion_image:first-child > a.link_banner:first-child
 mybox.naver.com##.btn_purchase
 mybox.naver.com##.corp_info_area
