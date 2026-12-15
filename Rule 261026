@@ -308,13 +308,6 @@ www.youtube.com##.ytp-fullscreen-quick-actions
 www.youtube.com##.ytp-paid-content-overlay-link
 www.youtube.com##button.ytp-button:nth-of-type(2)
 www.youtube.com##ytd-guide-collapsible-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope > .ytd-guide-collapsible-entry-renderer.style-scope
-www.youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:nth-of-type(1)
-www.youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:nth-of-type(3)
-www.youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:nth-of-type(4)
-www.youtube.com##ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:nth-of-type(6)
-www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(4)
-www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(5)
-www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(6)
 ##.goodTube_menuButton
 yinhuadm.net##div.page.player:first-child > div.dbcute:last-child > img
 dm84.tv###qrcode
