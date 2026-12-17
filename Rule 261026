@@ -211,7 +211,6 @@ mybox.naver.com##div.lnb_box:nth-of-type(3)
 mybox.naver.com##div.lnb_box:nth-of-type(5)
 naver.com###newsstand
 naver.com###footer
-naver.com###feed > div.feed_area:nth-child(2) > div.feed_box:last-child
 naver.com###widgetboard
 njavtv.com##.aspect-h-9.aspect-w-16 > .vsc-hidden.vsc-controller
 njavtv.com##.gap-2.grid-cols-2.grid.text-nord14.list-none.mb-4
