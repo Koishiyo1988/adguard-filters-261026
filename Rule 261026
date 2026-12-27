@@ -1,7 +1,7 @@
 ! Title: My AdGuard Personal Filter
 ! Description: Personal ad-blocking rules shared between my PCs
 ! Homepage: https://github.com/
-! Version: 261224
+! Version: 261228
 ! Expires: 1 hour
 
 ! Add personal rules below
@@ -320,6 +320,7 @@ youtube.com###expander-collapser-button
 ##.goodTube_menuButton
 yinhuadm.net##div.page.player:first-child > div.dbcute:last-child > img
 dm84.tv###qrcode
+dm84.tv##div.container:first-child > div:nth-child(3)
 ##.jw-logo-top-right
 supjav.com##header.header:first-child > div.container.clearfix > div.top.clearfix:first-child > a:first-child > img.logo
 lotteglogis.com###container > div.subVisualArea:first-child
